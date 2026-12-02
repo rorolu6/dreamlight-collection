@@ -1,1 +1,22 @@
-{"name": "Ma collection enchantée", "short_name": "Collection enchantée", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f6f3eb", "theme_color": "#29483b", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{
+  "name": "Ma collection enchantée",
+  "short_name": "Collection enchantée",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#302044",
+  "theme_color": "#302044",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

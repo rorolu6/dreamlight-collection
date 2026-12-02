@@ -10,3 +10,20 @@ body{--bg:#F5EFFB;--panel:#fff;--fg:#44305F;--line:#D9C6EB;--accent:#76549D;--pi
 #shellheader{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}#shellheader:after{display:none}#signature{width:100%;max-width:760px;aspect-ratio:1616 / 208;justify-self:center;position:relative;padding:0;background-size:contain;background-position:center;container-type:inline-size}#signature h1{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:1.6% 16% 0;font-size:clamp(10px,4cqw,30px);white-space:nowrap;line-height:1;margin:0}.compact #signature{aspect-ratio:auto;min-height:36px;padding:0}.compact #signature h1{position:static;padding:0;white-space:normal}.world:disabled{opacity:.42;filter:grayscale(1);cursor:not-allowed;border:1px solid var(--line);background:var(--panel)}
 
 .settingsSave{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin:16px 0 0}.saveSettings{background:linear-gradient(90deg,#9876D5,#E5A1CC);color:#241733;font-weight:700;border:1px solid #9876D5;padding:12px;border-radius:12px}.saveSettings:disabled{opacity:.45;cursor:default}.settingsStatus{font-size:14px;color:var(--fg);text-align:center;min-height:1em}
+
+#menuOpen{width:44px!important;height:44px!important;min-width:44px;display:grid;place-items:center;padding:0!important;font-size:26px!important;line-height:1;}
+
+/* Aurore enchantée — progression harmonisée */
+progress{accent-color:#9876D5}progress::-webkit-progress-value{transition:width .35s ease}progress::-moz-progress-bar{border-radius:12px;transition:width .35s ease}.goldprogress::-moz-progress-bar{background:linear-gradient(90deg,#C69A50,#F4D59A)}
+@media(prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}progress::-moz-progress-bar{transition:none}}.noanim progress::-webkit-progress-value{transition:none}.noanim progress::-moz-progress-bar{transition:none}
+
+.foodlink{margin:4px;padding:8px 12px;border-radius:12px;color:inherit;cursor:pointer}
+
+body{font-family:Nunito,system-ui,sans-serif!important}h1,h2,dialog .center h2{font-family:Marcellus,system-ui,sans-serif!important;font-weight:400}button,input,select{font-family:Nunito,system-ui,sans-serif!important}
+/* Retour à l’accueil depuis la bannière, sans changement visuel. */
+#shellheader #homeBanner{position:static;display:inline;color:inherit;font:inherit;line-height:inherit;background:none;border:0;border-radius:0;padding:0;margin:0;box-shadow:none;cursor:pointer;min-height:0;min-width:0;max-width:none;letter-spacing:inherit;text-align:inherit;white-space:inherit;transform:none;outline-offset:3px}
+#homeBanner::after{content:"";position:absolute;inset:0;cursor:pointer}
+#shellheader #homeBanner:focus-visible{outline:2px solid var(--accent);border-radius:4px}
+
+/* Web 1.6 — titres et commandes tactiles */
+#signature h1,#drawer h2{font-family:Marcellus,system-ui,sans-serif;font-weight:400}#shellheader #homeBanner{font-family:inherit!important}#homeBanner:focus-visible::after{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}#drawer .subnav button{min-height:44px}#shellheader #theme{min-height:44px}#gourmandFrame{min-height:360px;background:var(--bg)}
